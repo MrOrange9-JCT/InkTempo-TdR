@@ -6,9 +6,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://i.ibb.co/Xk6LxQfD/inktempo-logo-light.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://i.ibb.co/8DwTh3Xf/inktempo-logo-dark.png">
-    <img alt="InkTempo" src="https://i.ibb.co/8DwTh3Xf/inktempo-logo-dark.png">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MrOrange9-JCT/InkTempo-TdR/refs/heads/main/img/inktempo_logo_light.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MrOrange9-JCT/InkTempo-TdR/refs/heads/main/img/inktempo_logo_dark.png">
+    <img alt="InkTempo" src="https://raw.githubusercontent.com/MrOrange9-JCT/InkTempo-TdR/refs/heads/main/img/inktempo_logo_dark.png">
   </picture>
 </p>
 
